@@ -1,0 +1,1 @@
+https://github.com/TKat72/project-GiveIn/wiki/DB-Schema
