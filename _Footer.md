@@ -1,3 +1,2 @@
 DB Schem
-[Untitled (1).pdf](https://github.com/TKat72/project-GiveIn/files/8406596/Untitled.1.pdf)
-a
+![](https://dbdiagram.io/d/6229437861d06e6eadd443cc)
