@@ -1,14 +1,14 @@
 # Routs api 
   ## Back end 
 	
-     ### Authentication
+       Authentication
            Login 
               get/post - /api/session
            SignUp 
               get/post - /api/users
            Logout   
               delete - api/session
-     ### Posts  
+       Posts  
       
            Get all Posts 
               get - api/posts
