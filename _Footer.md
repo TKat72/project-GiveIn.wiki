@@ -25,9 +25,9 @@
 
 
 # Technologies
- * React/Redux
- * Express.JS
- * Css
+###  * React/Redux
+###  * Express.JS
+###  * Css
    
 
 
