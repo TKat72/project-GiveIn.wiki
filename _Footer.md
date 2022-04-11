@@ -24,7 +24,11 @@
 ### 7. You can sign in via Demo User or create an account yourself
 
 
-
+# Technologies
+ * React/Redux
+ * Express.JS
+ * Css
+   
 
 
 
