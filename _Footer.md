@@ -1,11 +1,11 @@
 # Getting Started
 ### 1. Clone this repistory
 
-###    https://github.com/TKat72/project-GiveIn
+  ###    https://github.com/TKat72/project-GiveIn
 
 ### 2. Install the project's dependencies
 
-###     npm install
+  ###    npm install
 
 ### 3. Add an .env file containing the variables from the .env.example file
 
@@ -13,13 +13,13 @@
 
 ### 5. Use the Sequelize CLI to apply the provided database migrations and seeder.
 
-###    npx dotenv sequelize db:migrate
+  ###    npx dotenv sequelize db:migrate
 
-###    npx dotenv sequelize db:seed:all
+  ###    npx dotenv sequelize db:seed:all
 
 ### 6. You can now test the application
 
-###    npm start
+  ###    npm start
 
 ### 7. You can sign in via Demo User or create an account yourself
 
